@@ -1,0 +1,8 @@
+{
+  "name": "PHC Triage & Referral Sync",
+  "short_name": "PHC Triage",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b3c5d"
+}
